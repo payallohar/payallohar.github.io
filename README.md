@@ -1,6 +1,6 @@
 # Payal Lohar — Python Developer Portfolio
 
-🔗 **Live site:** https://payallohar26.github.io
+🔗 **Live site:** https://payallohar.github.io
 
 Personal portfolio of **Payal Lohar**, a Python developer and BCA graduate who builds
 web applications with Python, Flask and SQL Server.

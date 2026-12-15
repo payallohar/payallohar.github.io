@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payal Lohar — Python Developer</title>
+<meta name="claude:search" content="A personal portfolio website for a Python developer and BCA graduate. Visitors read an about section with an education and work timeline, browse core skills and skill groups, try playable project demos (a phishing quiz, an OEE calculator with sliders and an animated threat map), and copy a contact email. Dark tech look with a glowing grid, an animated network behind the hero, a moving tools strip and a terminal visitors can type into, like a modern developer site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07111f;--soft:#0c1a2b;--line:#1b3049;--ink:#e8f0fa;--mute:#93a7bf;--acc:#6ea8ff;--acc-soft:#132a4c;--deep:#0a2540;--sky:#8fd3ff;--pink:#ff5c8a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#07111f;background-image:linear-gradient(rgba(110,168,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(110,168,255,.045) 1px,transparent 1px);background-size:56px 56px;color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.06;margin:0;letter-spacing:-.015em}
+p{margin:0}a{color:var(--acc)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:12px;font:600 15px "Hanken Grotesk",sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(28px,4vw,48px)}
+.sh h2{font-size:clamp(26px,3.2vw,36px);font-weight:800}
+.sh p{color:var(--mute);max-width:32em;font-size:16px}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.glow::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(110,168,255,.16),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}.glow:hover::after{opacity:1}
+.cs,.sg,.mail{position:relative}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(7,17,31,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{font-weight:700;font-size:18px;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:9px;background:var(--sky);color:var(--deep);display:grid;place-items:center;font-style:normal;font-size:14px;font-weight:800}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;align-items:center}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;color:#c7d6e8;text-decoration:none;font-weight:500;border-radius:8px}
+nav ul a:hover{color:#fff;background:#13355a}
+nav ul a.hire{background:var(--sky);color:var(--deep);font-weight:700;margin-left:6px}
+@media(max-width:640px){nav ul li:not(:last-child){display:none}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><i>PL</i>Payal Lohar</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a class="hire" href="#contact">Contact me</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero{background:radial-gradient(800px 500px at 85% 10%,rgba(110,168,255,.16),transparent 60%),radial-gradient(600px 420px at 0% 100%,rgba(255,92,138,.11),transparent 60%);color:#fff;padding:clamp(52px,8vw,100px) 0 clamp(60px,9vw,112px);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(143,211,255,.18),transparent 65%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,6vw,72px);align-items:center;position:relative;z-index:1}
+.hi{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:500;color:var(--sky);margin-bottom:20px}
+.hi b{width:9px;height:9px;border-radius:50%;background:#3ee08f;box-shadow:0 0 0 5px rgba(62,224,143,.18)}
+.hero h1{font-size:clamp(32px,4.2vw,48px);font-weight:800;line-height:1.08}
+.hero h1 span{display:block;font-weight:400;color:var(--sky);font-size:.5em;margin-top:12px}
+.hero .lead{font-size:clamp(16px,1.3vw,17px);color:#c7d6e8;margin:20px 0 28px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.b1{background:var(--sky);color:var(--deep)}.b2{border-color:#4a6e94;color:#fff;background:transparent}
+.b2:hover{background:#13355a}
+.term{background:rgba(6,16,30,.92);border:1px solid #24496f;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px rgba(143,211,255,.06),0 40px 90px -30px rgba(0,0,0,.7),0 0 70px -20px rgba(143,211,255,.35)}
+.tbar{display:flex;align-items:center;gap:8px;padding:0 8px 0 16px;height:46px;background:#0d2138;border-bottom:1px solid #1c3e63}
+.tbar i{width:12px;height:12px;border-radius:50%;background:#ff5f57}.tbar i:nth-child(2){background:#febc2e}.tbar i:nth-child(3){background:#28c840}
+.tbar em{flex:1;text-align:center;font:500 13px "JetBrains Mono",monospace;color:#8ea3ba;font-style:normal}
+.tbar button{min-height:36px;padding:0 12px;border-radius:8px;border:1px solid #24496f;background:transparent;color:#8fd3ff;font:500 12.5px "JetBrains Mono",monospace;cursor:pointer}
+.tbar button:hover{background:#13355a}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block}
+#tout{font:13px/1.8 "JetBrains Mono",ui-monospace,monospace;color:#c9d7e6;padding:20px 22px 24px;height:380px;overflow-y:auto;scrollbar-width:thin;white-space:pre-wrap;word-break:break-word}
+#tout .p{color:#3ee08f}#tout .p b{color:#8fd3ff;font-weight:500}
+#tout .s{color:#ffc66d}#tout .g{color:#3ee08f}#tout .m{color:#6c86a3}#tout .w{color:#fff;font-weight:500}#tout .pk{color:#ff7ab6}
+#tout .bar{color:#8fd3ff}#tout .f2{color:#8fd3ff}
+#tin{background:none;border:0;outline:0;color:#fff;font:inherit;padding:0;width:calc(100% - 15ch);min-width:12ch;caret-color:#8fd3ff}#tin::placeholder{color:#4c6582}
+@media(pointer:coarse){#tin{font-size:16px}}
+.tfoot em{margin-left:auto;font-style:normal;color:#8fd3ff}
+.cur{display:inline-block;width:.6em;height:1.15em;vertical-align:-.2em;background:#8fd3ff;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.tfoot{display:flex;flex-wrap:wrap;gap:6px 18px;padding:10px 18px;border-top:1px solid #1c3e63;background:#0a1b2f;font:12px "JetBrains Mono",monospace;color:#6c86a3}
+.tfoot span:first-child{color:#3ee08f}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="hi"><b></b>Open to Python developer roles</span>
+      <h1>Hi, I'm Payal Lohar<span>Python Developer · BCA graduate</span></h1>
+      <p class="lead">I build web applications that people use at work every day, with Python, Flask and SQL Server. My training portal, production-tracking system and security dashboard are all built for a listed pharmaceutical company.</p>
+      <div class="cta">
+        <a class="btn b1" href="#projects">See my work</a>
+        <a class="btn b2" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="term" aria-label="Animated terminal introducing Payal">
+      <div class="tbar"><i></i><i></i><i></i><em>payal@portfolio: ~</em><button id="replay" type="button">↻ replay</button></div>
+      <div id="tout"></div>
+      <div class="tfoot"><span>● main</span><span>Python</span><span>Flask</span><span>SQL Server</span><em>type help ↵</em></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.strip{border-block:1px solid var(--line);background:#0a1626;overflow:hidden;padding:18px 0}
+.track{display:flex;width:max-content;animation:mq 40s linear infinite}
+.strip:hover .track{animation-play-state:paused}
+.track span{display:flex;align-items:center;gap:14px;padding-right:44px;font-weight:600;font-size:17px;color:#c7d6e8;white-space:nowrap}
+.track span::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--pink);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="strip" aria-label="Tools I use"><div class="track" id="track"><span>Python</span><span>Flask</span><span>FastAPI</span><span>SQL Server</span><span>MySQL</span><span>SQLAlchemy</span><span>Pandas</span><span>NumPy</span><span>REST APIs</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>Excel automation</span><span>Postman</span><span>IIS</span></div></div>
+
+<style>
+#about{padding:clamp(60px,9vw,110px) 0}
+.ab{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
+.ab h2{font-size:clamp(26px,3.2vw,36px);font-weight:800;margin-bottom:20px}
+.ab .txt p{font-size:16px;color:var(--mute);margin-bottom:16px;max-width:36em}
+.ab .txt p:first-of-type{color:var(--ink);font-size:clamp(17px,1.5vw,18.5px);line-height:1.55}
+.tl{position:relative;padding-left:30px;display:grid;gap:22px;align-content:start}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.ti{position:relative;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.ti::before{content:"";position:absolute;left:-27px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.ti small{font-size:13px;font-weight:700;color:var(--acc)}
+.ti h3{font-size:17px;margin:4px 0 6px}
+.ti p{color:var(--mute);font-size:15.5px}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about">
+  <div class="wrap ab">
+    <div class="txt">
+      <h2>About me</h2>
+      <p>I'm a Python developer and a graduate in Computer Applications (BCA). I started my career by building real software for a real business, not just practice projects.</p>
+      <p>During my BCA I learned programming, databases and web development. At FDC Limited I put that to work. I have taken three internal applications from an idea to a working product: a cyber-security training portal for employees, an OEE (Overall Equipment Effectiveness) system for the production floor and a live threat dashboard for the security team.</p>
+      <p>I like work that sits between code and the people who use it: understanding how a team actually works, designing the database around it and building screens that make their day easier. I'm now deepening my skills in data structures and algorithms and in Django.</p>
+    </div>
+    <div class="tl">
+      <div class="ti"><small>2026 — Present</small><h3>Python Developer · FDC Limited</h3><p>Building in-house web apps with Flask and SQL Server: security-awareness training, OEE tracking and reporting, and a SOC threat dashboard.</p></div>
+      <div class="ti"><small>Education</small><h3>Bachelor of Computer Applications (BCA)</h3><p>Programming fundamentals, database management systems, web technologies and software engineering.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#skills{padding:clamp(60px,9vw,110px) 0;background:rgba(12,26,43,.72);border-block:1px solid var(--line)}
+.core{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-bottom:20px}
+.cs{background:linear-gradient(150deg,#2563eb,#0f2c6b);color:#fff;border:1px solid #3b6fe0;box-shadow:0 22px 44px -26px rgba(37,99,235,.7);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.cs svg{width:30px;height:30px}
+.cs h3{font-size:19px;font-weight:700}
+.cs p{font-size:15px;opacity:.9;line-height:1.5}
+.grp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.sg{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px}
+.sg h3{font-size:18px;font-weight:700;margin-bottom:4px;display:flex;align-items:center;gap:10px}
+.sg h3 i{width:30px;height:30px;border-radius:8px;background:var(--acc-soft);display:grid;place-items:center}
+.sg h3 i svg{width:17px;height:17px;stroke:var(--acc)}
+.sg>p{color:var(--mute);font-size:14.5px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;font-weight:500;padding:6px 12px;border-radius:9px;background:var(--soft);border:1px solid var(--line)}
+</style>
+<section id="skills">
+  <div class="wrap">
+    <div class="sh">
+      <h2>Skills</h2>
+      <p>The tools I use to ship working software. Each core skill is backed by an app that's running today.</p>
+    </div>
+    <div class="core" id="core"></div>
+    <div class="grp" id="grp"></div>
+  </div>
+</section>
+
+<style>
+#projects{padding:clamp(60px,9vw,110px) 0}
+.tabs{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;margin-bottom:18px}
+.tab{flex:1 1 0;min-height:56px;padding:9px 18px;border-radius:14px;border:1.5px solid var(--line);background:var(--soft);color:var(--ink);font:600 15.5px "Hanken Grotesk",sans-serif;cursor:pointer;text-align:left;display:grid;gap:1px;transition:background .2s,border-color .2s}
+.tab small{font-weight:400;font-size:13px;color:var(--mute)}
+.tab:hover{border-color:var(--acc)}
+.tab[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#07111f;box-shadow:0 0 30px -8px rgba(110,168,255,.6)}.tab[aria-selected=true] small{color:#0b2a55}
+.panel{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--bg);animation:fadein .35s ease-out;position:relative;box-shadow:0 30px 70px -34px rgba(0,0,0,.8)}
+.panel[hidden]{display:none}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}}
+.pinfo{padding:clamp(24px,3.2vw,40px);display:flex;flex-direction:column;gap:16px;justify-content:center}
+.status{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--acc-soft);color:var(--acc)}
+.status.live{background:#12301f;color:#6ee29a}
+.pinfo h3{font-size:clamp(22px,2.2vw,26px);font-weight:700}
+.pinfo .sum{color:var(--mute)}
+.pinfo ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:15.5px}
+.pinfo li{position:relative;padding-left:28px}
+.pinfo li::before{content:"✓";position:absolute;left:0;top:0;width:19px;height:19px;margin-top:2px;border-radius:50%;background:var(--acc-soft);color:var(--acc);font-size:11px;font-weight:700;display:grid;place-items:center}
+.built{font-size:14.5px;color:var(--mute);padding-top:14px;border-top:1px solid var(--line)}.built b{color:var(--ink);margin-right:6px}
+@media(max-width:860px){.panel{grid-template-columns:minmax(0,1fr)}.tab{flex:none}}
+.demo{background:var(--soft);padding:clamp(18px,2.6vw,28px);display:flex;flex-direction:column;gap:14px;min-height:330px}
+.demo.dark{background:#0b1b2e;color:#d6e2f0}
+.dh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tag{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--pink);color:#fff}
+.dm{font-size:14px;color:var(--mute);flex:1}.dark .dm{color:#8ea3ba}
+.demo h4{font-size:clamp(16px,1.5vw,18px);line-height:1.35;margin:0}
+.prog{height:6px;border-radius:3px;background:var(--line)}.prog i{display:block;height:100%;border-radius:3px;background:var(--acc);transition:width .4s}
+.opts{display:grid;gap:10px}
+.opt{min-height:48px;text-align:left;padding:10px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15.5px "Hanken Grotesk",sans-serif;cursor:pointer;transition:border-color .2s,transform .15s}
+.opt:hover:not(:disabled){border-color:var(--acc);transform:translateX(3px)}
+.opt:disabled{cursor:default}.opt.ok{border-color:#16a34a;background:#12301f}.opt.no{border-color:#dc2626;background:#3a1414}
+.exp{font-size:15px;color:var(--mute);min-height:1.5em}.exp b{color:var(--ink)}
+.dbtn{align-self:flex-start;min-height:44px;padding:0 20px;border-radius:11px;border:0;background:var(--acc);color:#0c1118;font:600 15px "Hanken Grotesk",sans-serif;cursor:pointer}
+.res{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin:auto 0}
+.res p{color:var(--mute);max-width:26em;font-size:15px}.res .dbtn{align-self:center}
+.badge{width:130px;height:130px;border-radius:50%;background:var(--acc);display:grid;place-content:center;justify-items:center;gap:4px;box-shadow:0 0 0 8px var(--acc-soft);animation:pop .5s ease-out}
+.badge.fail{background:#94a3b8}.badge svg{width:44px;height:44px}.badge b{color:#fff;font-size:12px;letter-spacing:.04em}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+.oee{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:22px;align-items:center}
+.ring{position:relative}.ring svg{width:100%;display:block}
+.ring circle{transition:stroke-dasharray .35s}
+.ring div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring b{font-size:clamp(22px,2.6vw,28px);font-weight:800;color:var(--acc);line-height:1}.ring span{font-size:13px;color:var(--mute)}
+.sl{display:grid;gap:14px}
+.sl label{display:grid;gap:4px}.sl label>span{display:flex;justify-content:space-between;font-size:15px}
+.sl em{font-style:normal;font-weight:700;color:var(--acc)}.sl small{font-size:13px;color:var(--mute)}
+.sl input{width:100%;accent-color:var(--acc);height:28px;cursor:pointer}
+.verdict{font-size:15px;padding:12px 14px;border-radius:12px;background:var(--bg);border-left:4px solid var(--acc)}
+.verdict.g{border-color:#16a34a}.verdict.m{border-color:#f59e0b}.verdict.r{border-color:#dc2626}
+@media(max-width:420px){.oee{grid-template-columns:minmax(0,1fr)}.ring{max-width:150px;margin:0 auto}}
+.pz{min-height:36px;padding:0 14px;border-radius:8px;border:1px solid #24496f;background:transparent;color:#8fd3ff;font:600 13px "Hanken Grotesk",sans-serif;cursor:pointer}
+.wm{width:100%;display:block}
+.arc{fill:none;stroke-width:1.8;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.2s ease-out forwards,fade .8s 1.8s forwards}
+.src{animation:fade .8s 1.8s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fade{to{opacity:0}}
+.pulse{animation:pl 1.6s ease-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pl{from{transform:scale(.5);opacity:.6}to{transform:scale(1.8);opacity:0}}
+.cnt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cnt div{background:#132a45;border-radius:12px;padding:10px 14px}
+.cnt b{display:block;font-size:22px;color:#fff;line-height:1.2}.cnt span{font-size:12.5px;color:#8ea3ba}
+.feed{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13.5px}
+.feed li{display:flex;gap:10px;align-items:baseline;padding:6px 10px;border-radius:8px;background:#0f2540}
+.feed time{font:12px "JetBrains Mono",monospace;color:#6c86a3;flex:none}.feed span{flex:1}.feed b{color:#fff;font-weight:600}
+.feed em{font-style:normal;color:#3ee08f;font-size:12.5px;flex:none}
+</style>
+<section id="projects">
+  <div class="wrap">
+    <div class="sh">
+      <h2>Featured projects</h2>
+      <p>Three applications I designed and built from scratch at FDC Limited. Pick a project and try its live demo.</p>
+    </div>
+    <div id="plist"></div>
+  </div>
+</section>
+
+<style>
+#contact{padding:clamp(60px,9vw,110px) 0;background:radial-gradient(700px 400px at 15% 0%,rgba(255,92,138,.15),transparent 60%),radial-gradient(700px 420px at 100% 100%,rgba(110,168,255,.2),transparent 60%),#081426;color:#fff;border-top:1px solid var(--line)}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:center}
+#contact h2{font-size:clamp(28px,3.4vw,38px);font-weight:800}
+#contact h2 span{color:var(--sky)}
+#contact p{margin-top:14px;color:#c7d6e8;max-width:32em;font-size:16px}
+.mail{background:var(--soft);border:1px solid var(--line);color:var(--ink);border-radius:22px;padding:26px;display:grid;gap:14px}
+.mail small{color:var(--mute);font-size:14px}
+.mail a.addr{font-size:clamp(17px,2vw,21px);font-weight:700;word-break:break-all;text-decoration:none;color:var(--acc)}
+.mail .row{display:flex;flex-wrap:wrap;gap:10px}
+.c1{background:var(--acc);color:#07111f}.c2{border-color:var(--acc);color:var(--acc);background:transparent}
+#cpmsg{font-size:14px;color:var(--mute);min-height:1.4em}
+@media(max-width:780px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{padding:26px 0;background:#050c16;border-top:1px solid var(--line);color:#8ea3ba;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's work <span>together.</span></h2>
+      <p>I'm looking for Python developer roles where I can keep building useful software and grow alongside experienced engineers. Send me an email and I'll get back to you.</p>
+    </div>
+    <div class="mail">
+      <small>Email</small>
+      <a class="addr" href="mailto:payal.lohar2626@gmail.com">payal.lohar2626@gmail.com</a>
+      <div class="row">
+        <button class="btn c1" id="cp" type="button">Copy email</button>
+        <a class="btn c2" href="mailto:payal.lohar2626@gmail.com">Write to me</a>
+      </div>
+      <span id="cpmsg" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© 2026 Payal Lohar</span><span>Built with Python in mind</span></div>
+</footer>
+
+<script>
+{
+const ic={
+ py:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-4 0-4 1.7-4 3v2h4.5v1H6c-2 0-3 1.5-3 4s1 4 3 4h2v-2.5c0-1.5 1.2-2.5 2.5-2.5h4c1.4 0 2.5-1 2.5-2.5V6c0-1.6-1.6-3-5-3z"/><path d="M12 21c4 0 4-1.7 4-3v-2h-4.5v-1H18c2 0 3-1.5 3-4"/><circle cx="10" cy="5.6" r=".6" fill="currentColor"/></svg>',
+ web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14l-2 2 2 2M16 14l2 2-2 2"/></svg>',
+ db:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>',
+ data:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+ api:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H6a2 2 0 0 0-2 2v4l-2 2 2 2v4a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v4l2 2-2 2v4a2 2 0 0 1-2 2h-2"/></svg>',
+ ui:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>',
+ tool:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>'
+};
+const C=[["py","Python","My main language. I use it for web back ends, data handling, Excel automation and log parsing."],
+ ["web","Flask","All three of my featured apps run on Flask, with routing, templates, sessions and role-based access."],
+ ["db","SQL Server","Schema design, queries, sequences and constraints for databases that run in production."],
+ ["data","Pandas & NumPy","Cleaning and shaping data, bulk Excel imports and building report-ready datasets."]];
+document.getElementById('core').innerHTML=C.map(([i,h,p])=>`<div class="cs">${ic[i]}<h3>${h}</h3><p>${p}</p></div>`).join('');
+
+const G=[["web","Backend","Server-side apps and business logic",["Python","Flask","FastAPI","SQLAlchemy","Jinja templates","Authentication & roles"]],
+ ["db","Databases","Design, query and maintain",["Microsoft SQL Server","MySQL","T-SQL","Schema design","ODBC / pyodbc","SSMS"]],
+ ["data","Data & automation","Turning raw data into reports",["Pandas","NumPy","Excel automation","openpyxl","Report generation"]],
+ ["api","APIs & integration","Connecting systems together",["REST APIs","JSON","Postman","Syslog parsing","Third-party feeds"]],
+ ["ui","Frontend","Screens people actually use",["HTML5","CSS3","JavaScript","SVG graphics","Responsive design"]],
+ ["tool","Tools & deployment","From the editor to the server",["VS Code","IIS on Windows Server","Waitress","Virtual environments"]]];
+document.getElementById('grp').innerHTML=G.map(([i,h,s,l])=>`<div class="sg"><h3><i>${ic[i]}</i>${h}</h3><p>${s}</p><div class="chips">${l.map(t=>`<span>${t}</span>`).join('')}</div></div>`).join('');
+
+const P=[
+ {id:"cybershield",name:"FDC CyberShield",kind:"Security training portal",status:"Live",
+  sum:"A cyber-security awareness portal where employees complete illustrated training, take a quiz and earn a certificate.",
+  pts:["Randomised quiz: one question from each set, so every paper is different","Automatic certificates for employees who pass","Admin panel to manage slides and questions without code"],
+  stack:"Python · Flask · SQL Server · IIS",pic:"quiz"},
+ {id:"oee",name:"OEE Management System",kind:"Manufacturing analytics",status:"Live",
+  sum:"A web app for production teams to record Overall Equipment Effectiveness data and see where machine time is lost.",
+  pts:["Data entry for production and stoppages, with bulk Excel import","Downtime, Pareto and OEE trend charts","Monthly Availability × Performance × Quality report exported to Excel"],
+  stack:"Python · Flask · SQL Server · Pandas",pic:"oee"},
+ {id:"threat-map",name:"SOC Live Threat Map",kind:"Security operations dashboard",status:"Built",
+  sum:"A real-time dashboard that turns raw security logs into a live world view of attack activity for a security operations centre.",
+  pts:["Parses syslog from multiple firewall and security products","Geolocates each attack and enriches it with open-source threat intelligence","Live world map, event feed, counters and alerts"],
+  stack:"Python · Flask · GeoIP · SVG / JavaScript",pic:"map"}
+];
+const demo={
+quiz(el){
+ const Q=[
+  {q:'An email from "IT Support" asks you to confirm your password through a link. What do you do?',o:['Click the link and confirm quickly','Report it as phishing','Reply with your password'],a:1,e:'IT teams never ask for passwords by email. Reporting it protects everyone.'},
+  {q:'Which of these links is safe to open?',o:['http://paypa1-secure.com/login','https://www.paypal.com','bit.ly/free-gift-now'],a:1,e:'Check the exact domain. Look-alike spellings and short links hide where you are really going.'},
+  {q:'You find a USB drive in the office car park. What should you do?',o:['Plug it in to find the owner','Hand it to the IT security team','Take it home to check'],a:1,e:'Unknown USB drives are a classic way to spread malware. Let IT handle it.'}];
+ let i=0,score=0;
+ const draw=()=>{
+  if(i==Q.length){const pass=score>=2;
+   el.innerHTML=`<div class="dh"><span class="tag">Live demo</span><span class="dm">CyberShield quiz</span></div>
+   <div class="res"><div class="badge ${pass?'':'fail'}"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${pass?'<path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>':'<path d="M18 6 6 18M6 6l12 12"/>'}</svg><b>${pass?'CERTIFIED':'TRY AGAIN'}</b></div>
+   <h4>You scored ${score} out of ${Q.length}</h4><p>${pass?'In the real app, passing generates a personalised certificate for the employee.':'In the real app, employees who don\'t pass can retake the quiz with a fresh mix of questions.'}</p>
+   <button class="dbtn" type="button">Take it again</button></div>`;
+   el.querySelector('.dbtn').onclick=()=>{i=0;score=0;draw()};return}
+  const c=Q[i];
+  el.innerHTML=`<div class="dh"><span class="tag">Live demo</span><span class="dm">Question ${i+1} of ${Q.length}</span></div>
+  <div class="prog"><i style="width:${(i/Q.length)*100}%"></i></div>
+  <h4>${c.q}</h4><div class="opts">${c.o.map((t,k)=>`<button type="button" class="opt" data-k="${k}">${t}</button>`).join('')}</div>
+  <p class="exp" aria-live="polite"></p>`;
+  el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+   const k=+b.dataset.k;if(k==c.a)score++;
+   el.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(+x.dataset.k==c.a)x.classList.add('ok');else if(x==b)x.classList.add('no')});
+   const ex=el.querySelector('.exp');ex.innerHTML=`<b>${k==c.a?'Correct.':'Not quite.'}</b> ${c.e}`;
+   const nb=document.createElement('button');nb.type='button';nb.className='dbtn';nb.textContent=i==Q.length-1?'See my result':'Next question';
+   nb.onclick=()=>{i++;draw()};ex.after(nb);nb.focus();
+  });
+ };
+ draw();
+},
+oee(el){
+ const F=[['a','Availability',88,'Run time ÷ planned time'],['p','Performance',92,'Actual speed ÷ ideal speed'],['q','Quality',97,'Good units ÷ total units']];
+ el.innerHTML=`<div class="dh"><span class="tag">Live demo</span><span class="dm">OEE calculator · sample numbers</span></div>
+ <div class="oee"><div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="var(--line)" stroke-width="12"/><circle id="arc" cx="60" cy="60" r="50" fill="none" stroke="var(--acc)" stroke-width="12" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 60 60)"/></svg><div><b id="ov">0%</b><span>OEE</span></div></div>
+ <div class="sl">${F.map(([k,n,v,h])=>`<label for="s${k}"><span><b>${n}</b> <em id="v${k}">${v}%</em></span><input id="s${k}" type="range" min="40" max="100" value="${v}"><small>${h}</small></label>`).join('')}</div></div>
+ <p class="verdict" id="vd"></p>`;
+ const upd=()=>{const [a,p,q]=F.map(f=>+el.querySelector('#s'+f[0]).value);F.forEach((f,j)=>el.querySelector('#v'+f[0]).textContent=[a,p,q][j]+'%');
+  const o=a*p*q/10000;el.querySelector('#ov').textContent=o.toFixed(1)+'%';el.querySelector('#arc').setAttribute('stroke-dasharray',`${o} 100`);
+  const v=el.querySelector('#vd');v.className='verdict '+(o>=85?'g':o>=60?'m':'r');
+  v.innerHTML=o>=85?'<b>World-class.</b> 85% and above is the usual benchmark for excellent lines.':o>=60?'<b>Typical.</b> Most plants sit between 60% and 85%. The Pareto chart shows where to focus.':'<b>Needs attention.</b> Below 60% means a lot of lost time. Stoppage logs show the biggest causes.'};
+ el.querySelectorAll('input').forEach(s=>s.oninput=upd);upd();
+},
+map(el){
+ let d='';for(let y=20;y<240;y+=10)for(let x=14;x<426;x+=10){const nx=(x-14)/412,ny=(y-20)/220;const land=(nx<.3&&ny>.1&&ny<.5)||(nx>.18&&nx<.32&&ny>=.5&&ny<.92)||(nx>.42&&nx<.56&&ny>.08&&ny<.38)||(nx>.44&&nx<.6&&ny>=.38&&ny<.84)||(nx>.56&&nx<.9&&ny>.06&&ny<.52)||(nx>.78&&nx<.92&&ny>.66&&ny<.88);if(land)d+=`<circle cx="${x}" cy="${y}" r="1.7"/>`}
+ const T=[300,128],S=[[70,70,'United States'],[105,185,'Brazil'],[205,62,'Netherlands'],[228,70,'Germany'],[345,50,'Russia'],[350,100,'China'],[338,145,'Vietnam'],[222,170,'Nigeria'],[378,198,'Australia']],
+  K=['Port scan','Brute-force login','Malware C2 callback','Phishing URL','SQL injection attempt'],still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ el.classList.add('dark');
+ el.innerHTML=`<div class="dh"><span class="tag">Live demo</span><span class="dm">Simulated attack data</span><button class="pz" type="button">Pause</button></div>
+ <svg class="wm" viewBox="0 0 440 250" role="img" aria-label="Animated world map with attack arcs converging on protected sites"><g fill="#3a6188">${d}</g><g class="arcs"></g>
+ <circle class="pulse" cx="${T[0]}" cy="${T[1]}" r="14" fill="#ff5c8a" opacity=".3"/><circle cx="${T[0]}" cy="${T[1]}" r="5" fill="#fff"/><text x="${T[0]+10}" y="${T[1]+22}" font-size="11" fill="#d6e2f0" font-family="Hanken Grotesk">Protected sites</text></svg>
+ <div class="cnt"><div><b id="mc">0</b><span>attacks blocked</span></div><div><b id="mt">—</b><span>top origin</span></div></div>
+ <ul class="feed" aria-live="off"></ul>`;
+ const g=el.querySelector('.arcs'),feed=el.querySelector('.feed'),tally={};let n=0,timer=null;
+ const tick=()=>{const s=S[Math.floor(Math.random()*S.length)],k=K[Math.floor(Math.random()*K.length)],col=Math.random()<.5?'#ff5c8a':'#8fd3ff';
+  const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',`M${s[0]} ${s[1]} Q${(s[0]+T[0])/2} ${Math.min(s[1],T[1])-55} ${T[0]} ${T[1]}`);p.setAttribute('stroke',col);p.setAttribute('pathLength','1');p.setAttribute('class','arc');g.appendChild(p);
+  const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');dot.setAttribute('cx',s[0]);dot.setAttribute('cy',s[1]);dot.setAttribute('r','3.5');dot.setAttribute('fill',col);dot.setAttribute('class','src');g.appendChild(dot);
+  setTimeout(()=>{p.remove();dot.remove()},2600);
+  n++;tally[s[2]]=(tally[s[2]]||0)+1;el.querySelector('#mc').textContent=n;el.querySelector('#mt').textContent=Object.entries(tally).sort((a,b)=>b[1]-a[1])[0][0];
+  const t=new Date(),hh=[t.getHours(),t.getMinutes(),t.getSeconds()].map(v=>String(v).padStart(2,'0')).join(':');
+  const li=document.createElement('li');li.innerHTML=`<time>${hh}</time><span>${k} from <b>${s[2]}</b></span><em>blocked</em>`;feed.prepend(li);while(feed.children.length>4)feed.lastChild.remove();
+ };
+ const pz=el.querySelector('.pz');
+ const start=()=>{if(!timer){timer=setInterval(tick,1100);pz.textContent='Pause'}},stop=()=>{clearInterval(timer);timer=null;pz.textContent='Play'};
+ for(let j=0;j<4;j++)tick();
+ if(still){stop();return}
+ let paused=false;pz.onclick=()=>{paused=!paused;paused?stop():start()};
+ const io2=new IntersectionObserver(e=>{e[0].isIntersecting&&!paused?start():stop()});io2.observe(el);
+}
+};
+const pl=document.getElementById('plist');
+pl.innerHTML=`<div class="tabs" role="tablist" aria-label="Projects">${P.map((p,i)=>`<button class="tab" role="tab" id="t-${p.id}" aria-controls="p-${p.id}" aria-selected="${i==0}" tabindex="${i==0?0:-1}" type="button">${p.name}<small>${p.kind}</small></button>`).join('')}</div>
+${P.map((p,i)=>`<article class="panel" role="tabpanel" id="p-${p.id}" aria-labelledby="t-${p.id}"${i?' hidden':''}>
+ <div class="pinfo">
+  <span class="status${p.status=='Live'?' live':''}">${p.status=='Live'?'● Live in production':'● Built'}</span>
+  <h3>${p.name}</h3><p class="sum">${p.sum}</p>
+  <ul>${p.pts.map(t=>`<li>${t}</li>`).join('')}</ul>
+  <p class="built"><b>Built with</b> ${p.stack}</p>
+ </div>
+ <div class="demo" data-d="${p.pic}"></div>
+</article>`).join('')}`;
+document.querySelectorAll('.demo').forEach(el=>demo[el.dataset.d](el));
+const tabs=[...pl.querySelectorAll('.tab')];
+const show=t=>{tabs.forEach(x=>{const on=x==t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})};
+tabs.forEach((t,i)=>{t.onclick=()=>show(t);t.onkeydown=e=>{const d=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0;if(d){const n=tabs[(i+d+tabs.length)%tabs.length];show(n);n.focus()}}});
+
+const out=document.getElementById('tout');
+const L=[
+ ['c','whoami'],
+ ['o','<span class="w">Payal Lohar</span> <span class="m">—</span> Python Developer <span class="m">·</span> BCA graduate'],
+ ['c','python -c "import payal; print(payal.stack)"'],
+ ['o',"[<span class=\"s\">'Python'</span>, <span class=\"s\">'Flask'</span>, <span class=\"s\">'FastAPI'</span>, <span class=\"s\">'SQL Server'</span>, <span class=\"s\">'Pandas'</span>, <span class=\"s\">'REST APIs'</span>]"],
+ ['c','python deploy.py --projects'],
+ ['b','CyberShield','live'],['b','OEE System','live'],['b','Threat Map','built'],
+ ['o','<span class="g">✓ 3 projects shipped</span>'],
+ ['c','echo $STATUS'],
+ ['o','<span class="pk">Open to Python developer roles</span> <span class="m">→ scroll down</span>']
+];
+const PR='<span class="p">payal<b>@</b>portfolio</span><span class="m">:~$</span> ';
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let run=0;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const barHTML=(n,k,st)=>`<span class="w">${n.padEnd(13)}</span><span class="bar">[${'■'.repeat(k)}${'·'.repeat(16-k)}]</span>${st?` <span class="g">✓ ${st}</span>`:''}`;
+function staticAll(){out.innerHTML=L.map(l=>l[0]=='c'?PR+l[1]:l[0]=='b'?barHTML(l[1],16,l[2]):l[1]).join('\n')+'\n';ask()}
+async function play(){
+ const me=++run;out.innerHTML='';
+ if(still){staticAll();return}
+ for(const l of L){
+  if(me!==run)return;
+  const row=document.createElement('div');out.appendChild(row);
+  if(l[0]=='c'){row.innerHTML=PR;const t=document.createElement('span');row.appendChild(t);const cu=document.createElement('span');cu.className='cur';row.appendChild(cu);
+   await wait(350);for(const ch of l[1]){if(me!==run)return;t.textContent+=ch;await wait(28+Math.random()*40)}
+   await wait(220);cu.remove();
+  }else if(l[0]=='b'){for(let k=0;k<=16;k++){if(me!==run)return;row.innerHTML=barHTML(l[1],k,k==16?l[2]:'');await wait(45)}await wait(120)}
+  else{row.innerHTML=l[1];await wait(260)}
+ }
+ ask();
+}
+const esc=x=>x.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const say=h=>{const d=document.createElement('div');d.innerHTML=h;out.appendChild(d)};
+const go=id=>setTimeout(()=>document.getElementById(id).scrollIntoView({behavior:still?'auto':'smooth'}),700);
+const SK='<span class="s">python</span>  flask · fastapi · sqlalchemy\n<span class="s">data</span>    pandas · numpy · excel automation\n<span class="s">db</span>      sql server · mysql · t-sql\n<span class="s">web</span>     javascript · html · css · rest apis · json';
+const AB='Python developer and BCA graduate. I build Flask + SQL Server\napps that real teams use every day.';
+const CMD={
+ help:()=>say('<span class="m">commands:</span> <span class="w">about</span>  <span class="w">skills</span>  <span class="w">projects</span>  <span class="w">contact</span>  <span class="w">ls</span>  <span class="w">clear</span>\n<span class="m">psst… try</span> <span class="pk">sudo hire payal</span>'),
+ about:()=>say(AB),'cat about.txt':()=>say(AB),
+ whoami:()=>say('<span class="w">Payal Lohar</span> <span class="m">—</span> Python Developer · BCA graduate'),
+ skills:()=>say(SK),'python skills.py':()=>say(SK),
+ projects:()=>{say('CyberShield <span class="g">live</span> · OEE System <span class="g">live</span> · Threat Map <span class="g">built</span>\n<span class="m">→ opening projects…</span>');go('projects')},
+ contact:()=>{say('<span class="pk">payal.lohar2626@gmail.com</span>\n<span class="m">→ opening contact…</span>');go('contact')},
+ ls:()=>say('<span class="f2">about.txt</span>   <span class="f2">skills.py</span>   <span class="f2">projects/</span>   <span class="f2">contact.md</span>'),
+ date:()=>say(new Date().toLocaleString()),
+ clear:()=>{out.innerHTML=''},
+ 'sudo hire payal':()=>{say('<span class="g">[sudo] access granted ✓</span> excellent decision.\n<span class="m">→ opening contact…</span>');go('contact')}
+};
+function ask(){
+ const row=document.createElement('div');row.innerHTML=PR;
+ const inp=document.createElement('input');inp.id='tin';inp.setAttribute('aria-label','Type a terminal command');inp.autocomplete='off';inp.spellcheck=false;inp.setAttribute('autocapitalize','off');inp.placeholder="type help and press Enter";
+ row.appendChild(inp);out.appendChild(row);out.scrollTop=out.scrollHeight;
+ inp.addEventListener('keydown',e=>{
+  if(e.key!=='Enter')return;e.preventDefault();
+  const v=inp.value.trim();row.innerHTML=PR;const t=document.createElement('span');t.textContent=v;row.appendChild(t);
+  if(v){const k=v.toLowerCase().replace(/\s+/g,' ');(CMD[k]||(()=>say(`<span class="pk">command not found:</span> ${esc(v)}  <span class="m">try</span> <span class="w">help</span>`)))()}
+  ask();out.querySelector('#tin').focus({preventScroll:true});
+ });
+}
+document.querySelector('.term').addEventListener('click',e=>{if(e.target.closest('button'))return;const i=out.querySelector('#tin');if(i)i.focus({preventScroll:true})});
+staticAll();
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();play()}});io.observe(out);
+document.getElementById('replay').addEventListener('click',play);
+
+const msg=document.getElementById('cpmsg');
+document.getElementById('cp').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('payal.lohar2626@gmail.com');msg.textContent='Email copied to clipboard.'}
+ catch(e){msg.textContent='Copy blocked. Select the address above to copy it.'}
+});
+const tr=document.getElementById('track');tr.innerHTML+=tr.innerHTML.replace(/<span>/g,'<span aria-hidden="true">');
+{const cv=document.getElementById('net'),cx=cv.getContext('2d');let W=0,H=0,pts=[],on=true,raf=0;const m={x:-999,y:-999};
+ const size=()=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);const n=Math.round(Math.min(90,W*H/15000));pts=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}))};
+ const draw=()=>{cx.clearRect(0,0,W,H);
+  for(let i=0;i<pts.length;i++){const a=pts[i];
+   if(!still){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1}
+   for(let j=i+1;j<pts.length;j++){const b=pts[j],dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy;if(d<16900){cx.strokeStyle=`rgba(110,168,255,${(1-d/16900)*.17})`;cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+   const mx=a.x-m.x,my=a.y-m.y,md=mx*mx+my*my;if(md<32400){cx.strokeStyle=`rgba(255,92,138,${(1-md/32400)*.55})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(m.x,m.y);cx.stroke()}
+   cx.fillStyle='rgba(143,211,255,.6)';cx.beginPath();cx.arc(a.x,a.y,1.6,0,7);cx.fill()}
+  if(!still&&on)raf=requestAnimationFrame(draw)};
+ size();draw();
+ const ro=new ResizeObserver(()=>{size();if(still)draw()});ro.observe(cv);
+ const hr=document.getElementById('top');
+ hr.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+ hr.addEventListener('pointerleave',()=>{m.x=-999;m.y=-999});
+ const io3=new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!on&&!still){on=true;draw()}else if(!v){on=false;cancelAnimationFrame(raf)}});io3.observe(cv);
+}
+document.querySelectorAll('.cs,.sg,.ti,.panel,.mail').forEach(x=>x.classList.add('glow'));
+document.addEventListener('pointermove',e=>{const g=e.target.closest&&e.target.closest('.glow');if(!g)return;const r=g.getBoundingClientRect();g.style.setProperty('--mx',(e.clientX-r.left)+'px');g.style.setProperty('--my',(e.clientY-r.top)+'px')});
+if(!still){const rv=[...document.querySelectorAll('.sh,.ab .txt,.ti,.cs,.sg,#plist,#contact .wrap>*')];rv.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*90+'ms'});
+ const io4=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io4.unobserve(e.target)}}),{threshold:.1});rv.forEach(el=>io4.observe(el))}
+
+}
+</script>
+</body>
+</html>
